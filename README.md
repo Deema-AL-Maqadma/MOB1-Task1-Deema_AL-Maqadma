@@ -74,3 +74,7 @@ All tasks were developed in isolated feature branches, pushed, and merged into `
 
 ### Dark Mode
 ![Dark Mode](dark.jpeg)
+
+
+## Business Card Showcase 💼
+<img src="1797350014190.jpg" alt="Business Card Mockup" /> 
